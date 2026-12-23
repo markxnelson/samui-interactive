@@ -194,6 +194,17 @@
       font-size: 0.8rem;
       color: var(--muted);
     }
+    footer a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      text-decoration-color: rgba(163, 157, 147, 0.5);
+      transition: color 0.2s, text-decoration-color 0.2s;
+    }
+    footer a:hover, footer a:focus-visible {
+      color: var(--fg);
+      text-decoration-color: var(--fg);
+    }
   </style>
 </head>
 <body>
@@ -228,7 +239,7 @@
         <p>Stories told with care, from first idea to final cut.</p>
       </div>
     </section>
-    <section class="contact">
+    <section class="contact" id="contact">
       <h2>Contact <span class="en" lang="en">· Get in touch</span></h2>
       <form id="contact-form">
         <!-- Web3Forms access key: identifies the destination inbox without revealing it -->
@@ -250,7 +261,7 @@
       </form>
     </section>
   </main>
-  <footer>&copy; <span id="year">2026</span> Samui Interactiff</footer>
+  <footer>&copy; <span id="year">2026</span> Samui Interactiff &middot; <a href="privacy/">Confidentialité <span lang="en">/ Privacy</span></a></footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
