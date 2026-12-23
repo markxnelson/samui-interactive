@@ -106,12 +106,33 @@
     }
     .channel svg { width: 1.2em; height: 1.2em; fill: currentColor; }
     .channel .sep { opacity: 0.5; }
+    .laurels {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem 2.5rem;
+      max-width: 520px;
+      margin: 2.5rem auto 0;
+    }
+    .laurels img {
+      width: clamp(140px, 38vw, 190px);
+      height: auto;
+      display: block;
+      filter: invert(1) sepia(18%) brightness(0.92);
+      mix-blend-mode: screen;
+      opacity: 0.65;
+      transition: opacity 0.25s ease;
+    }
+    .laurels img:hover {
+      opacity: 0.85;
+    }
     .about {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 3rem;
       max-width: 900px;
-      margin: 3.5rem auto 0;
+      margin: 3rem auto 0;
     }
     .about .fr { text-align: right; }
     .about .en { text-align: left; }
@@ -229,6 +250,10 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
       <span>Notre chaîne YouTube</span><span class="sep" aria-hidden="true">·</span><span lang="en">Our YouTube channel</span>
     </a>
+    <section class="laurels" aria-label="Distinctions / Awards">
+      <img src="WINNER%20-%20Toronto%20AI%20Awards%20-%202026.png" alt="Winner — Toronto AI Awards 2026" width="1735" height="1152" loading="lazy">
+      <img src="HONORABLE%20MENTION%20-%20Los%20Angeles%20Movie%20%20Music%20Video%20Awards%20-%202026.png" alt="Honorable Mention — Los Angeles Movie &amp; Music Video Awards 2026" width="1735" height="1152" loading="lazy">
+    </section>
     <section class="about">
       <div class="fr">
         <p class="tagline">Production vidéo sur mesure</p>
